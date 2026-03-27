@@ -4,8 +4,8 @@ CONFIG -= app_bundle
 CONFIG -= qt
 
 SOURCES += \
-        ejercicios.cpp \
-        main.cpp
+        Sources/ejercicios.cpp \
+        Sources/main.cpp
 
 HEADERS += \
-        ejercicios.h
+        Headers/ejercicios.h
